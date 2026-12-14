@@ -1,5 +1,6 @@
 import os
 
+# The honest excuse: meetings about the deadline ate the deadline.
 ENTRY = (
     "I missed it because my calendar had six hours of meetings about "
     "this deadline and zero hours to do it, and I was too embarrassed "
